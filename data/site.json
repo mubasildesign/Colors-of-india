@@ -12,5 +12,10 @@
   "inspiredBy": {
     "label": "xiaoxiaodong.ai",
     "url": "https://xiaoxiaodong.ai"
+  },
+  "productHunt": {
+    "url": "https://www.producthunt.com/products/colors-of-india?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-colors-of-india",
+    "img": "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1330403&t=1796143370090",
+    "alt": "Colors of India - 999 Indian-inspired colors for designers and creators | Product Hunt"
   }
 }

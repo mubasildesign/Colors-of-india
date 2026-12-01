@@ -193,6 +193,7 @@ if (!fs.existsSync(DIST)) {
       if (!html.includes(SITE.repo) || !html.includes("gh-link")) fail(`${rel}: missing GitHub link in the top bar`);
       if (!html.includes("data-vi ")) fail(`${rel}: missing value index dialog`);
       if (!html.includes("data-welcome")) fail(`${rel}: missing welcome card`);
+      if (!html.includes("ph-badge") || !html.includes("producthunt.com/products/colors-of-india")) fail(`${rel}: missing Product Hunt badge`);
       if (!html.includes(SITE.contact)) fail(`${rel}: missing feedback link`);
       if ((html.match(/data-greetings/g) || []).length !== 1) fail(`${rel}: welcome card needs one greeting list`);
     }

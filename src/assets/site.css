@@ -943,6 +943,15 @@ body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-event
 .hint-lock[hidden] { display: none; }
 .hint-lock .i { width: 14px; height: 14px; margin-top: 2px; }
 
+/* Product Hunt badge in the top bar: wide screens only, light or dark image to match the theme. */
+.ph-badge { display: none; flex: none; align-items: center; margin-right: 4px; border-radius: 8px; transition: transform 0.2s; }
+.ph-badge img { height: 34px; width: auto; }
+.ph-badge .ph-dark { display: none; }
+[data-theme="dark"] .ph-badge .ph-light { display: none; }
+[data-theme="dark"] .ph-badge .ph-dark { display: block; }
+.ph-badge:hover { transform: translateY(-1px); }
+@media (min-width: 1340px) { .ph-badge { display: inline-flex; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }

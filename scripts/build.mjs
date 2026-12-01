@@ -178,6 +178,7 @@ function topbar(loc, slug) {
         <div class="listbox" id="cmdk-list" role="listbox" hidden></div>
       </div>
       <div class="topbar-right">
+        <a class="ph-badge" href="${esc(site.productHunt.url)}" target="_blank" rel="noopener noreferrer"><img class="ph-light" alt="${esc(site.productHunt.alt)}" width="250" height="54" src="${esc(site.productHunt.img)}&amp;theme=light" loading="lazy"><img class="ph-dark" alt="" aria-hidden="true" width="250" height="54" src="${esc(site.productHunt.img)}&amp;theme=dark" loading="lazy"></a>
         <div class="join hide-sm" role="group" aria-label="${esc(t(loc, "ui.theme"))}">${themeBtn("light", "sun")}${themeBtn("dark", "moon")}${themeBtn("system", "system")}</div>
         <details class="dropdown hide-md" data-accent-menu>
           <summary class="btn btn-ghost" aria-label="${esc(t(loc, "ui.accent"))}"><span class="dot" data-accent-dot style="background:var(--accent)"></span><span data-accent-name>${esc(accents[0].en)}</span></summary>
